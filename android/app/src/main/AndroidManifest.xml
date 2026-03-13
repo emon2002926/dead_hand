@@ -30,7 +30,7 @@
         </activity>
         <meta-data
             android:name="com.google.mlkit.vision.DEPENDENCIES"
-            android:value="face,pose" />
+            android:value="face,pose,segment" />
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
